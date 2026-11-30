@@ -1,6 +1,6 @@
 
 import { useEffect, useRef } from "react";
-import { X, ArrowUpRight } from "lucide-react";
+import { X, ArrowUpRight,Instagram  } from "lucide-react";
 import { CULTURAL_DIMENSIONS, UI_COPY } from "../data/gabesData";
 import type { DimensionKey, Language } from "../types/gabes";
 
@@ -197,9 +197,30 @@ export function AboutModal({
             </section>
 
             {/* FOOTER */}
-    <footer className="border-t border-white/10 pt-6 text-xs leading-6 text-white/40">
-  <p>WE ARE GABÈS — A cultural identity initiative.</p>
-  <p className="mt-2">© {new Date().getFullYear()} WE ARE GABÈS. All rights reserved.</p>
+<footer className="flex flex-col gap-5 border-t border-white/10 pt-6 md:flex-row md:items-center md:justify-between">
+
+  <div className="text-xs leading-6 text-white/40">
+    <p>WE ARE GABÈS — A cultural identity initiative.</p>
+    <p className="mt-2">
+      © {new Date().getFullYear()} WE ARE GABÈS. All rights reserved.
+    </p>
+  </div>
+
+  <a
+    href="https://www.instagram.com/we_are_gabes/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Follow WE ARE GABÈS on Instagram"
+    className="group inline-flex w-fit items-center gap-3 border border-white/10 px-5 py-3 text-xs tracking-widest text-white/70 transition hover:border-[#c7a46a] hover:text-[#c7a46a]"
+  >
+    <Instagram size={18} />
+    <span>FOLLOW OUR JOURNEY</span>
+    <ArrowUpRight
+      size={14}
+      className="transition-transform group-hover:-translate-y-1 group-hover:translate-x-1"
+    />
+  </a>
+
 </footer>
           </div>
         )}
